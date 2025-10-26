@@ -1,3 +1,5 @@
+#student please repractics this project 2 times
+
 #step 1 complete
 
 def calculator_bi():
